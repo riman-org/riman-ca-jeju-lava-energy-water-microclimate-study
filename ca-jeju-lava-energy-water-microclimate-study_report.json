@@ -858,5 +858,9 @@
       ],
       "conclusion": "L'Eau Énergétique de Lave de Jeju démontre un fort attrait sensoriel et des caractéristiques d'absorption adaptées aux hivers canadiens, mais fait face à des obstacles importants en matière de confiance des consommateurs et de perception de la valeur. Le NPS négatif (-41,0) souligne le besoin urgent d'une communication transparente concernant l'origine des ingrédients et la validation clinique. En donnant la priorité à l'éducation B2B via des programmes de formation certifiés et en traitant la sensibilité aux prix grâce à des promotions ciblées, RIMAN peut combler le fossé entre l'efficacité technique et l'acceptation du marché. Les itérations futures devraient se concentrer sur le renforcement de la crédibilité scientifique des affirmations de nutrition minérale pour s'aligner sur la demande croissante de solutions de soins de la peau basées sur des preuves en Amérique du Nord."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
